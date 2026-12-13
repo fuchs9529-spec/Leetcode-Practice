@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Binary Tree/Binary Tree 1/Binary Tree 1.iml" filepath="$PROJECT_DIR$/Binary Tree/Binary Tree 1/Binary Tree 1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Binary Tree/Binary Tree 2/Binary Tree 2.iml" filepath="$PROJECT_DIR$/Binary Tree/Binary Tree 2/Binary Tree 2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Graph Search II DFS/DFS 2/DFS 2.iml" filepath="$PROJECT_DIR$/Graph Search II DFS/DFS 2/DFS 2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DP/DP1/DP1.iml" filepath="$PROJECT_DIR$/DP/DP1/DP1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DP/DP2/DP2.iml" filepath="$PROJECT_DIR$/DP/DP2/DP2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Graph Search I BFS/Graph Search I BFS.iml" filepath="$PROJECT_DIR$/Graph Search I BFS/Graph Search I BFS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Graph Search II DFS/Graph Search II DFS.iml" filepath="$PROJECT_DIR$/Graph Search II DFS/Graph Search II DFS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/HashTableandStringI/HashTableandStringI.iml" filepath="$PROJECT_DIR$/HashTableandStringI/HashTableandStringI.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Heap-TOPK/Heap-TOPK.iml" filepath="$PROJECT_DIR$/Heap-TOPK/Heap-TOPK.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Interview test/Interview test.iml" filepath="$PROJECT_DIR$/Interview test/Interview test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Interview test1111/Interview test1111.iml" filepath="$PROJECT_DIR$/Interview test1111/Interview test1111.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Java code test.iml" filepath="$PROJECT_DIR$/.idea/Java code test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Linked List/Linked List.iml" filepath="$PROJECT_DIR$/Linked List/Linked List.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Recursion/Recursion.iml" filepath="$PROJECT_DIR$/Recursion/Recursion.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Recursion/Recursion1/Recursion1.iml" filepath="$PROJECT_DIR$/Recursion/Recursion1/Recursion1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Interview test/TwoPoint/TwoPoint.iml" filepath="$PROJECT_DIR$/Interview test/TwoPoint/TwoPoint.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Recursion/atothepowerofb/atothepowerofb.iml" filepath="$PROJECT_DIR$/Recursion/atothepowerofb/atothepowerofb.iml" />
+    </modules>
+  </component>
+</project>

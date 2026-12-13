@@ -40,20 +40,20 @@ The sequence [1, 2, 3, #, #, 4] represents the following binary tree:
  */
 public class PreorderTraversal {
     public List<Integer> preOrder(TreeNode root) {
-        List<Integer> result=new ArrayList<>();
-        if(root==null){
+        List<Integer> result = new ArrayList<>();
+        if (root == null) {
             return result;
         }
 
-        Deque<TreeNode> stack=new ArrayDeque<TreeNode>();
+        Deque<TreeNode> stack = new ArrayDeque<TreeNode>();
         stack.offerFirst(root);
-        while(!stack.isEmpty()){
-            TreeNode cur=stack.pollFirst();
-           result.add(cur.key);
-            if(cur.right!=null){
-               stack.offerFirst(cur.right);
+        while (!stack.isEmpty()) {
+            TreeNode cur = stack.pollFirst();
+            result.add(cur.key);
+            if (cur.right != null) {
+                stack.offerFirst(cur.right);
             }
-            if (cur.left!=null){
+            if (cur.left != null) {
                 stack.offerFirst(cur.left);
             }
         }

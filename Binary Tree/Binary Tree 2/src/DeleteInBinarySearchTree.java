@@ -11,35 +11,36 @@ The smallest larger node is first candidate after deletion
  */
 public class DeleteInBinarySearchTree {
     public TreeNode deleteTree(TreeNode root, int key) {
-        if(root==null){
+        if (root == null) {
             return null;
         }
-        if(root.key>key){
-            root.left=deleteTree(root.left,key);
+        if (root.key > key) {
+            root.left = deleteTree(root.left, key);
             return root;
         }
-        if(root.key<key){
-            root.right=deleteTree(root.right,key);
+        if (root.key < key) {
+            root.right = deleteTree(root.right, key);
             return root;
         }
         //1.leaf&only right
-        if(root.left==null){
+        if (root.left == null) {
             return root.right;
         }
-        if(root.right==null){
+        if (root.right == null) {
             return root.left;
         }
 
-            if(root.right.left==null){
-                root.right.left=root.left;
-                return root.right;
-            }
-            TreeNode smallest=deleteSmall(root.right);
-            smallest.left=root.left;
-            smallest.right=root.right;
+        if (root.right.left == null) {
+            root.right.left = root.left;
+            return root.right;
+        }
+        TreeNode smallest = deleteSmall(root.right);
+        smallest.left = root.left;
+        smallest.right = root.right;
 
         return smallest;// Write your solution here
     }
+
     private TreeNode deleteSmall(TreeNode cur) {
         TreeNode prev = cur;
         cur = cur.left;

@@ -41,14 +41,14 @@ insert 6, the tree becomes
 */
 public class InsertInBinarySearchTree {
     public TreeNode insert(TreeNode root, int key) {
-        if(root==null){
+        if (root == null) {
             return new TreeNode(key);
         }
-        if(root.key<key){
-            root.right=insert(root.right,key);
+        if (root.key < key) {
+            root.right = insert(root.right, key);
         }
-        if(root.key>key){
-            root.left=insert(root.left,key);
+        if (root.key > key) {
+            root.left = insert(root.left, key);
         }
         return root;// Write your solution here
     }
